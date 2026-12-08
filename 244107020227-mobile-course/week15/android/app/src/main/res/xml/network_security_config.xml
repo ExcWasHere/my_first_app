@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Menolak seluruh koneksi cleartext dan hanya memercayai CA sistem.
+  Pin sertifikat tambahan dapat ditambahkan pada <domain-config> bila backend
+  sudah menyediakan CA yang stabil (lihat docs/security-review.md).
+-->
+<network-security-config>
+    <base-config cleartextTrafficPermitted="false">
+        <trust-anchors>
+            <certificates src="system" />
+        </trust-anchors>
+    </base-config>
+</network-security-config>
